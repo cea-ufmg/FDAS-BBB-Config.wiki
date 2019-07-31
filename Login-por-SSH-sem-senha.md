@@ -12,4 +12,14 @@ E gere uma chave salvando o arquivo em `~/.ssh/id_rsa` e sem senha. É possível
 scp id_rsa.pub debian@192.168.7.1:~/
 ```
 
+Em seguida, no BeagleBone, crie a pasta `~/.ssh` se ela não existir e adicione o conteúdo da chave pública no arquivo authorized keys. É importante também alterar as permissões dos arquivos para que eles não sejam modificados sem permissão, como medida de segurança.
+
+```
+mkdir ~/.ssh
+chmod go-rwx ~/.ssh
+cat id_rsa.pub >> ~/.ssh/autorized_keys
+chmod go-rw ~/.ssh/autorized_keys
+```
+
+Pronto, agora é possível fazer login sem digitar a senha!
  
