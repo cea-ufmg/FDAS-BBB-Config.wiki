@@ -14,6 +14,14 @@ iface usb0 inet static
 
 Rota default para internet
 --------------------------
+No BeagleBone:
+
 ```
-ip route add default via 192.168.7.1
+sudo ip route add default via 192.168.7.1
 ```
+
+Compartilhando a internet no Ubuntu
+-----------------------------------
+
+Ver instruções em [https://help.ubuntu.com/community/Internet/ConnectionSharing].
+No Kubuntu 18.04 eu tive que abrir a configuração pelo comando `nm-connection-editor`, pelo applet não funcionou. É importante também definir o ip da conexão compartilhada.
