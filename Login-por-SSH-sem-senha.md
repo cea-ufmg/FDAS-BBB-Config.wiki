@@ -22,4 +22,18 @@ chmod go-rw ~/.ssh/autorized_keys
 ```
 
 Pronto, agora é possível fazer login sem digitar a senha!
+
+Criando um atalho para a conexão
+--------------------------------
+
+Além de fazer SSH sem senha, é possível criar um _alias_ para a conexão, de forma que não seja necessário digitar `debian@192.168.7.2` toda vez que for conectar ou transferir arquivos. Para configurar isso é só editar o arquivo `~/.ssh/config`. A minha configuração está abaixo.
  
+```
+Host fdas
+    Hostname 192.168.7.2
+    User debian
+    IdentityFile ~/.ssh/id_rsa
+```
+
+Para conectar, é só executar o comando `ssh fdas`. Para copiar arquivos basta fazer `scp arquivo_local.txt fdas:~/`
+
