@@ -34,3 +34,5 @@ Referências úteis
 -----------------
 
 * [[https://elinux.org/Building_for_BeagleBone]]
+* [[https://elinux.org/Building_BBB_Kernel]] desatualizada mas tem coisa útil
+* [[https://elinux.org/Building_for_BeagleBone]] desatualizada mas tem coisa útil
