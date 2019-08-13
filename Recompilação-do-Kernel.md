@@ -25,9 +25,9 @@ Instalação
 ```
 mkdir /tmp/install_boot
 mkdir /tmp/install_root
-armmake INSTALL_PATH=/tmp/install_boot INSTALL_MOD_PATH=/tmp/install_root install
-armmake INSTALL_PATH=/tmp/install_boot INSTALL_MOD_PATH=/tmp/install_root modules_install
-armmake INSTALL_PATH=/tmp/install_boot INSTALL_MOD_PATH=/tmp/install_root dtbs_install
+armmake INSTALL_PATH=/tmp/install_boot install
+armmake INSTALL_MOD_PATH=/tmp/install_root modules_install
+armmake INSTALL_PATH=/tmp/install_boot dtbs_install
 ```
 
 Referências úteis
