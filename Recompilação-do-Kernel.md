@@ -1,28 +1,28 @@
-Obtenha o fonte de [[https://github.com/beagleboard/linux/]].
+Obtenha um fonte de [[https://github.com/beagleboard/linux/releases]].
 
-Definir um alias para simplificar a compilação cruzada
-```
+```bash
+# Download do código fonte (escolha a versão desejada)
+wget https://github.com/beagleboard/linux/archive/4.14.108-ti-r114.tar.gz
+tar -xf 4.14.108-ti-r114.tar.gz
+cd linux-4.14.108-ti-r114
+
+# Definir um alias para simplificar a compilação cruzada
 alias armmake='make -j7 ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- '
-```
 
-Carregar a configuração default do Beaglebone
-```
+# Carregar a configuração default do Beaglebone
 armmake bb.org_defconfig
-```
 
-Reconfiguração do kernel
-```
+# Reconfiguração do kernel
 armmake menuconfig
-```
 
-Compilação do Kernel
-```
+# Compilação do Kernel
 armmake
 armmake modules dtb
-```
 
-Instalação
-```
+# Geração dos pacotes .deb
+armmake bindeb-pkg
+
+# Instalação em uma pasta (para transferência posterior)
 mkdir /tmp/install_boot
 mkdir /tmp/install_root
 armmake INSTALL_PATH=/tmp/install_boot install
