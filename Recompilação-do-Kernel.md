@@ -1,4 +1,5 @@
-Obtenha um fonte de [[https://github.com/beagleboard/linux/releases]].
+Em [[https://github.com/beagleboard/linux/]] temos o kernel do BeagleBone com os patches 
+necessários aplicados e os firmwares inclusos.
 
 ```bash
 # Download do código fonte (escolha a versão desejada)
@@ -36,3 +37,5 @@ Referências úteis
 * [[https://elinux.org/Building_for_BeagleBone]]
 * [[https://elinux.org/Building_BBB_Kernel]] desatualizada mas tem coisa útil
 * [[https://elinux.org/Building_for_BeagleBone]] desatualizada mas tem coisa útil
+* [[https://github.com/RobertCNelson/bb-kernel]] contém scripts de compilação do kernel, download do firmware e aplicação de patches.
+* [[http://beagleboard.org/source]] contém scripts para geração das imagens do BeagleBone.
