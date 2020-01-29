@@ -23,5 +23,5 @@ sudo ip route add default via 192.168.7.1
 Compartilhando a internet no Ubuntu
 -----------------------------------
 
-Ver instruções em [https://help.ubuntu.com/community/Internet/ConnectionSharing].
-No Kubuntu 18.04 eu tive que abrir a configuração pelo comando `nm-connection-editor`, pelo applet não funcionou. É importante também definir o ip da conexão compartilhada.
+Ver instruções em [[https://help.ubuntu.com/community/Internet/ConnectionSharing]].
+No Kubuntu 18.04 eu tive que abrir a configuração com comando `nm-connection-editor`, pelo applet não funcionou. Outra alternativa é a interface do terminal `nmtui`. É importante também definir o ip da conexão compartilhada.
